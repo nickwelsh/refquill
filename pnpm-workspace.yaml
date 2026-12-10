@@ -15,6 +15,7 @@ minimumReleaseAgeExclude:
   - '@nickwelsh/docs-base@1.1.0'
   - '@nickwelsh/threeslash@0.0.6'
 overrides:
+  'ws@>=8.0.0 <8.23.0': 8.23.0
   # Keep Waku's Node adapter past the path and WebSocket security fixes.
   'waku>@hono/node-server': 2.1.8
   # The upstream linter and math extension still pin vulnerable parser versions.
