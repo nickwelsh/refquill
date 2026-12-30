@@ -22,7 +22,8 @@ overrides:
   micromark-extension-math>katex: 0.18.2
   # TypeDoc still requires minimatch 10 (GHSA-g3hv-75wg-m249).
   # Pair this override with the TypeDoc patch for minimatch 11's partial-match API.
-  typedoc>minimatch: ^11.0.1
+  typedoc>minimatch: 11.0.31
+  'minimatch@>=11.0.0 <11.0.31': 11.0.31
   # markdownlint still pins re2js 2.8.6 (GHSA-gg6h-894w-4m9c).
   markdownlint>re2js: ^2.8.7
 patchedDependencies:
